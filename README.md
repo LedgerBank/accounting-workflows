@@ -10,6 +10,9 @@ Evidence-based accounting workflow and workpaper designs.
 
 **Status: presentation preview.** This repository contains scope and design documentation. It does not contain a released implementation or a live service.
 
+> **Working version:** installable skills, offline workpaper tools, the process map and training are in
+> [practitioner-kit](https://github.com/LedgerBank/practitioner-kit). This repository keeps the design documents.
+
 ## Role in the headless platform
 
 LedgerBank is being organized around a common financial capability layer. Applications,
